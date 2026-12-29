@@ -32,17 +32,15 @@ Il affiche uniquement des fenêtres et des animations simulant un faux problème
 
 ## 🚀 Installation et téléchargement
 
-⭐ Méthode recommandée : télécharger la version .exe
+### ⭐ Méthode recommandée : télécharger la version `.exe`
 
 C'est la méthode la plus simple pour utiliser Virulent.
 
-⬇️ Téléchargez Virulent.exe en cliquant ici
+**[⬇️ Téléchargez Virulent.exe en cliquant ici](https://github.com/Juju405thereal/Virulent/releases/download/Installer/Virulent.Installer.exe)**
 
-Cliquez sur le lien ci-dessus.
-
-Téléchargez le fichier Virulent.exe.
-
-Lancez le fichier téléchargé.
+1. Cliquez sur le lien ci-dessus.
+2. Téléchargez le fichier `Virulent.Installer.exe`.
+3. Lancez le fichier téléchargé et suivez les instructions.
 
 **⚠️ Avertissement Windows :**
 
