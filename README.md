@@ -28,6 +28,13 @@ Il ne :
 
 Il affiche uniquement des fenêtres et des animations simulant un faux problème informatique.
 
+**🛑 Arrêter la simulation à tout moment**
+
+Vous pouvez arrêter la simulation à tout moment en :
+
+  1. Sélectionnant la fenêtre de Virulent.
+  2. Appuyant sur `Ctrl + S`.
+
 ⚠️ Les effets plein écran peuvent temporairement masquer le bureau et empêcher un accès normal aux autres fenêtres pendant leur exécution.
 
 ## 🚀 Installation et téléchargement
