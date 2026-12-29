@@ -36,7 +36,7 @@ Il affiche uniquement des fenêtres et des animations simulant un faux problème
 
 C'est la méthode la plus simple pour utiliser Virulent.
 
-**[⬇️ Téléchargez Virulent.exe en cliquant ici](https://github.com/Juju405thereal/Virulent/releases/download/Installer/Virulent.Installer.exe)**
+**[⬇️ Téléchargez l'installeur de Virulent 1.0 en cliquant ici](https://github.com/Juju405thereal/Virulent/releases/download/Installer/Virulent.Installer.exe)**
 
 1. Cliquez sur le lien ci-dessus.
 2. Téléchargez le fichier `Virulent.Installer.exe`.
