@@ -72,6 +72,12 @@ Virulent.py
 
 Aucune bibliothèque externe supplémentaire n'est normalement nécessaire.
 
+## 🌍 Langue et compatibilité
+
+- **Langue disponible :** français uniquement pour le moment.
+- **Systèmes compatibles :** Windows 10 et Windows 11.
+- **Autres versions de Windows :** elles n'ont pas encore été testées. Leur compatibilité n'est donc pas garantie.
+
 ## ⚙️ Technologies utilisées
 
 - Python
