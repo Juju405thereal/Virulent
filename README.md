@@ -43,7 +43,7 @@ Vous pouvez arrêter la simulation à tout moment en :
 
 C'est la méthode la plus simple pour utiliser Virulent.
 
-**[⬇️ Téléchargez l'installeur de Virulent 1.0 en cliquant ici](https://github.com/Juju405thereal/Virulent/releases/download/Installer/Virulent.Installer.exe)**
+**[⬇️ Téléchargez l'installeur de Virulent 1.0 en cliquant ici](https://github.com/Juju405thereal/Virulent/releases/download/Installer/Installer.Virulent.1.0.0.exe)**
 
 1. Cliquez sur le lien ci-dessus.
 2. Téléchargez le fichier `Virulent.Installer.exe`.
